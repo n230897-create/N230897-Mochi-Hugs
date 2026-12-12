@@ -6,12 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mochi Hugs | A Little World of Fluff</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
 <header class="navbar">
-
-    <header class="navbar">
     <nav class="nav-links">
 
         <a href="#home" class="logo">
@@ -27,11 +26,20 @@
         <a href="#contact">Contact</a>
 
     </nav>
+    <button class="cart-btn" type="button">
+            Cart (<span id="cart-count">0</span>)
+        </button>
+
+        <button class="theme-btn" id="theme-toggle" type="button">
+            🌙 Dark
+        </button>
+    <script src="js/script.js" defer></script>
 </header>
 </header>
 <section class="hero" id="home">
 
     <div class="hero-content">
+        <p id="greeting" class="hero-greeting"></p>
         <p class="hero-tag">A LITTLE WORLD OF FLUFF</p>
 
         <h1>Big Hugs, Little Moments!</h1>
@@ -91,7 +99,166 @@
         </div>
 
     </div>
+</section>
+<section class="why-us">
+
+    <div class="section-heading">
+        <p>THE MOCHI HUGS PROMISE</p>
+        <h2>Why You'll Love Us</h2>
+        <span>Every plushie comes with a little extra love!</span>
+    </div>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <div class="feature-icon">🧸</div>
+            <h3>Super Soft</h3>
+            <p>Soft and cuddly companions for your cozy moments.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💗</div>
+            <h3>Made with Love</h3>
+            <p>Every plushie brings happiness and smiles.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📦</div>
+            <h3>Safe Packaging</h3>
+            <p>Carefully packed and ready for your hugs.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">✨</div>
+            <h3>Adorable Designs</h3>
+            <p>Discover cute companions for every personality.</p>
+        </div>
+
+    </div>
 
 </section>
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="images/about.jpg" alt="Mochi Hugs Teddy Bear">
+    </div>
+   
+<div class="about-content">
+
+    <p class="about-tag">OUR LITTLE STORY</p>
+
+    <h2>More Than Just a Plushie!</h2>
+
+    <p>
+        Welcome to Mochi Hugs, a little world filled
+        with softness, smiles and endless cuddles.
+        We believe every plushie can bring comfort,
+        happiness and beautiful memories.
+    </p>
+
+    <h3>Why Choose Us?</h3>
+
+    <ul class="why-list">
+        <li>Super soft and cuddly plushies</li>
+        <li>Adorable and unique designs</li>
+        <li>Carefully packed with love</li>
+        <li>Perfect gifts for your loved ones</li>
+    </ul>
+
+    <h3>How It Works</h3>
+
+    <ol class="steps-list">
+        <li>Choose your favourite plushie.</li>
+        <li>Add it to your cart and place your order.</li>
+        <li>Receive your cuddly companion at your doorstep.</li>
+    </ol>
+
+    <a href="#shop" class="about-btn">
+        Explore Our Collection
+    </a>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+        <p>LET'S STAY CONNECTED</p>
+        <h2>Contact Us</h2>
+        <span>We would love to hear from you!</span>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Get in Touch 💗</h3>
+
+            <p>
+                Have questions about our plushies?
+                Send us a message. We'd love to help!
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:hello@mochihugs.com">
+                    hello@mochihugs.com
+                </a>
+            </p>
+
+            <h3>Follow Us</h3>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="external-link">
+                    Instagram
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="external-link">
+                    LinkedIn
+                </a>
+
+                <a href="https://github.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="external-link">
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+        <form id="contact-form">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number">
+
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="5"
+                placeholder="Write your message here"></textarea>
+
+            <p id="form-error" class="form-error"></p>
+            <p id="form-success" class="form-success"></p>
+
+            <button type="submit" class="submit-btn">
+                Send Message 💗
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
 </body>
 </html>
