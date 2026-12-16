@@ -503,4 +503,143 @@ body {
     transform: scale(0.95);
 }
 
+/* DARK MODE */
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Main Background */
+
+body.dark {
+    background-color: #171421;
+    color: #fceaf3;
+}
+
+/* Header */
+
+body.dark .navbar {
+    background-color: #211b2d;
+}
+
+body.dark .navbar a {
+    color: #fceaf3;
+}
+
+/* All Sections */
+
+body.dark .hero,
+body.dark .collection,
+body.dark .why-us,
+body.dark .about,
+body.dark .contact {
+    background-color: #171421;
+    color: #fceaf3;
+}
+
+/* Headings and Paragraphs */
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark span,
+body.dark li {
+    color: #fceaf3;
+}
+
+/* Product Cards */
+
+body.dark .product-card,
+body.dark .feature-card {
+    background-color: #282235;
+    color: #fceaf3;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* About Section */
+
+body.dark .about-content {
+    color: #fceaf3;
+}
+
+/* Contact Section */
+
+body.dark .contact-info,
+body.dark #contact-form {
+    background-color: #282235;
+    color: #fceaf3;
+}
+
+/* Form Inputs */
+
+body.dark input,
+body.dark textarea {
+    background-color: #211b2d;
+    color: white;
+    border: 1px solid #765c83;
+}
+
+body.dark input::placeholder,
+body.dark textarea::placeholder {
+    color: #c5b6cf;
+}
+
+/* Buttons */
+
+body.dark .cart-btn,
+body.dark .theme-btn {
+    background-color: #d96b96;
+    color: white;
+}
+
+/* Remove Button */
+
+body.dark .remove-from-cart {
+    background-color: #282235;
+    color: #ffabc9;
+    border-color: #d96b96;
+}
+
+/* Contact Links */
+
+body.dark a {
+    color: #ffabc9;
+}
+body.dark .product-card,
+body.dark .feature-card,
+body.dark .navbar,
+body.dark .hero,
+body.dark .collection,
+body.dark .why-us,
+body.dark .about,
+body.dark .contact {
+    transition: all 0.3s ease;
+}
+body.dark .hero {
+    background: #171421 !important;
+    color: #fceaf3;
+}
+body.dark .hero h1,
+body.dark .hero p,
+body.dark .hero .hero-tag {
+    color: #fceaf3 !important;
+}
+
+body.dark .hero .hero-btn {
+    background-color: #d96b96;
+    color: white;
+}
+body.dark .collection,
+body.dark .why-us,
+body.dark .about,
+body.dark .contact {
+    background: #171421 !important;
+    color: #fceaf3;
+}
+body.dark .section-heading h2,
+body.dark .section-heading p,
+body.dark .section-heading span {
+    color: #fceaf3 !important;
+}
 
