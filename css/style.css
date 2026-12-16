@@ -642,4 +642,11 @@ body.dark .section-heading p,
 body.dark .section-heading span {
     color: #fceaf3 !important;
 }
+h2 {
+    color: #e75480;
+    text-align: center;
+}
 
+p {
+    font-size: 18px;
+}
