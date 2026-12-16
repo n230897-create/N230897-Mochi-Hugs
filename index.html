@@ -11,14 +11,15 @@
 <body>
 
 <section class="audio-section">
-    <h2>Enjoy Our Happy Vibes!</h2>
+    <h2>Enjoy Our Happy Vibes! 🎵</h2>
 
-    <audio controls>
-        <source src="audiomusic.mp3" type="audio/mpeg">
-
-        Your browser does not support audio.
+    <audio id="bgMusic" controls loop preload="metadata">
+        <source src="audio/audiomusic.mp3.mp3" type="audio/mpeg">
     </audio>
+
+    <p id="audioStatus"></p>
 </section>
+
 <header class="navbar">
 
     <nav class="nav-links">
@@ -233,7 +234,16 @@
 </section>
 
 <section class="contact" id="contact">
+<section class="video-section">
+    <h2>Welcome to Mochi Hugs!</h2>
 
+    <video width="400" controls poster="images/logo.png">
+        <source src="videos/intro.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/_VymVayMPVI?si=hhhhzwXmtGU-YSeF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d154644.8473599069!2d80.50710482163488!3d16.545470948375772!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1stoys%20store%20in%20vijawada!5e0!3m2!1sen!2sin!4v1797437511005!5m2!1sen!2sin" width="250" height=250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</section>
     <div class="section-heading">
         <p>LET'S STAY CONNECTED</p>
         <h2>Contact Us</h2>
@@ -282,7 +292,6 @@
                 </a>
             </div>
         </div>
-
         <form id="contact-form">
 
             <label for="name">Your Name</label>
