@@ -10,7 +10,9 @@
 </head>
 <body>
 
+
 <header class="navbar">
+
     <nav class="nav-links">
 
         <a href="#home" class="logo">
@@ -24,16 +26,17 @@
         <a href="#contact">Contact</a>
 
     </nav>
-    <button class="cart-btn" type="button">
-            Cart (<span id="cart-count">0</span>)
-        </button>
 
-        <button class="theme-btn" id="theme-toggle" type="button">
-            🌙 Dark
-        </button>
-    <script src="js/script.js" defer></script>
+    <button class="cart-btn">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </button>
+
+    <button class="theme-btn" id="theme-toggle" type="button">
+        🌙 Dark
+    </button>
+
 </header>
-</header>
+
 <section class="hero" id="home">
 
     <div class="hero-content">
@@ -64,36 +67,78 @@
             <img src="images/teddy.jpg" alt="Teddy Bear">
             <h3>Classic Teddy Bear</h3>
             <p>₹499</p>
+            <button class="add-to-cart" data-product="teddy">
+          Add to Cart
+          </button>
+
+          <button class="remove-from-cart" data-product="teddy">
+            Remove from Cart
+          </button>
         </div>
 
         <div class="product-card">
             <img src="images/bunny.jpg" alt="Pink Bunny">
             <h3>Fluffy Pink Bunny</h3>
             <p>₹399</p>
+            <button class="add-to-cart" data-product="teddy">
+        Add to Cart
+    </button>
+
+    <button class="remove-from-cart" data-product="teddy">
+        Remove from Cart
+    </button>
         </div>
 
         <div class="product-card">
             <img src="images/bear.jpg" alt="White Bear">
             <h3>Cloud White Bear</h3>
             <p>₹599</p>
+           <button class="add-to-cart" data-product="teddy">
+             Add to Cart
+        </button>
+
+         <button class="remove-from-cart" data-product="teddy">
+           Remove from Cart
+      </button>
         </div>
 
         <div class="product-card">
             <img src="images/capybara.jpg" alt="Capybara">
             <h3>Cute Capybara</h3>
             <p>₹449</p>
+         <button class="add-to-cart" data-product="teddy">
+        Add to Cart
+    </button>
+
+    <button class="remove-from-cart" data-product="teddy">
+        Remove from Cart
+    </button>
         </div>
 
         <div class="product-card">
             <img src="images/octopus.jpg" alt="Octopus">
             <h3>Happy Octopus</h3>
             <p>₹349</p>
+     <button class="add-to-cart" data-product="teddy">
+        Add to Cart
+    </button>
+
+    <button class="remove-from-cart" data-product="teddy">
+        Remove from Cart
+    </button>
         </div>
 
         <div class="product-card">
             <img src="images/cat.jpg" alt="Cat Plushie">
             <h3>Fluffy Kitty</h3>
             <p>₹399</p>
+       <button class="add-to-cart" data-product="teddy">
+        Add to Cart
+        </button>
+
+        <button class="remove-from-cart" data-product="teddy">
+        Remove from Cart
+       </button>   
         </div>
 
     </div>

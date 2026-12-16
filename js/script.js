@@ -103,3 +103,54 @@ if (backToTopButton) {
         });
     });
 }
+
+let cart = {};
+
+const cartCountElement = document.getElementById("cart-count");
+
+function updateCartCount() {
+
+    let totalItems = Object.values(cart).reduce(
+        (total, quantity) => total + quantity, 0
+    );
+
+    if (cartCountElement) {
+        cartCountElement.textContent = totalItems;
+    }
+}
+document.querySelectorAll(".add-to-cart").forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        const product = this.dataset.product;
+
+        cart[product] = (cart[product] || 0) + 1;
+
+        updateCartCount();
+
+    });
+
+});
+document.querySelectorAll(".remove-from-cart").forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        const product = this.dataset.product;
+
+        if (cart[product] && cart[product] > 0) {
+
+            cart[product]--;
+
+            if (cart[product] === 0) {
+                delete cart[product];
+            }
+
+            updateCartCount();
+
+        } else {
+            alert("This product is not in your cart! 💗");
+        }
+
+    });
+
+});

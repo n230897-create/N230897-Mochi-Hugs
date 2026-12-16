@@ -13,11 +13,16 @@ body {
 }
 
 .navbar {
+    position:sticky;
     width: 100%;
-    background-color: #fff0f5;
     padding: 12px 25px;
     box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff0f5;
 }
+
 
 .nav-links {
     display: flex;
@@ -442,4 +447,60 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* Add to Cart Button */
+
+.add-to-cart {
+    background-color: #e889ad;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 0 15px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+.add-to-cart:hover {
+    background-color: #d96b96;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(217, 107, 150, 0.3);
+}
+
+/* Click Effect */
+
+.add-to-cart:active {
+    transform: scale(0.95);
+}
+
+/* Remove from Cart Button */
+
+.remove-from-cart {
+    background-color: #fff0f5;
+    color: #d96b96;
+    border: 1px solid #e889ad;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 0 15px;
+    transition: all 0.3s ease;
+}
+
+.remove-from-cart:hover {
+    background-color: #d96b96;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(217, 107, 150, 0.3);
+}
+
+.remove-from-cart:active {
+    transform: scale(0.95);
+}
+
 
